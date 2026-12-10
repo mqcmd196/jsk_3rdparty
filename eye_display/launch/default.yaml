@@ -44,21 +44,23 @@ angry:
   path_iris: "/iris.jpg"
   path_pupil: "/pupil.jpg"
   path_reflex: "/reflex.jpg"
-  path_upperlid: "/upperlid.jpg"
+  path_upperlid: "/upperlid_ldown.png"
   upperlid_position: [0]
-  upperlid_default_pos_x: 50
-  upperlid_default_pos_y: 40
-  upperlid_default_theta: -30
+  upperlid_default_pos_x: 75
+  upperlid_default_pos_y: 7
+  upperlid_default_theta: 0
+  upperlid_position: [120]
 sad:
   path_outline: "/outline.jpg"
   path_iris: "/iris.jpg"
   path_pupil: "/pupil.jpg"
   path_reflex: "/reflex.jpg"
-  path_upperlid: "/upperlid.jpg"
+  path_upperlid: "/upperlid_rdown.png"
   upperlid_position: [0]
-  upperlid_default_pos_x: 100
-  upperlid_default_pos_y: 40
-  upperlid_default_theta: 30
+  upperlid_default_pos_x: 75
+  upperlid_default_pos_y: 7
+  upperlid_default_theta: 0
+  upperlid_position: [130]
 happy:
   path_outline: "/outline.jpg"
   upperlid_default_pos_x: 75
