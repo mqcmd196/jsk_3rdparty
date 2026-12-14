@@ -74,6 +74,7 @@ public:
   std::map<std::string, EyeAsset> eye_asset_map;
 
   EyeManager();
+  void release_png_memory() { sprite_upperlid.releasePngMemory(); }
 
   void init(const int image_width, const int image_height);
   void set_gaze_direction(float look_x, float look_y);
