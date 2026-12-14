@@ -103,9 +103,13 @@ void receive_configuration(const void *data)
   std::map<std::string, EyeAsset> assets;
   std::string initial_emotion;
   {
+    // LovyanGFX caches the PNG decoder across frames. Reclaim its buffer
+    // before allocating the JSON document for a new configuration.
+    eye.release_png_memory();
     DynamicJsonDocument document(12288);
-    if (deserializeJson(document, message.data.data, message.data.size)) {
-      eye.logerror("Invalid eye configuration JSON");
+    auto error = deserializeJson(document, message.data.data, message.data.size);
+    if (error) {
+      eye.logerror("Invalid eye configuration JSON: %s", error.c_str());
       return;
     }
     JsonObject settings = document["eye_asset"];
